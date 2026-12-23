@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Durga Dental Clinic | Sramika Nagar, Gajuwaka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #1d4ed8;
+      --primary-dark: #1e40af;
+      --primary-light: #eff6ff;
+      --accent: #f59e0b;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --bg: #ffffff;
+      --bg-alt: #f8fafc;
+      --whatsapp: #16a34a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 16px;
+    }
+
+    .brand h1 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+
+    .brand span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, background 0.15s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #fff;
+    }
+
+    .btn-whatsapp:hover {
+      background: #15803d;
+    }
+
+    .btn-outline {
+      border: 1.5px solid var(--border);
+      background: #fff;
+      color: var(--text);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(180deg, var(--primary-light) 0%, #ffffff 100%);
+      padding: 64px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #fff;
+      border: 1px solid #bfdbfe;
+      color: var(--primary-dark);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .hero h2 {
+      font-size: clamp(2rem, 4vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--muted);
+      margin-bottom: 26px;
+      max-width: 580px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .info-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    .info-card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      color: var(--primary);
+    }
+
+    .info-item {
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+
+    .info-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .info-item strong {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    /* Sections */
+    section {
+      padding: 64px 0;
+    }
+
+    .section-alt {
+      background: var(--bg-alt);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 40px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.6rem, 3vw, 2.1rem);
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    /* Trust Grid */
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .trust-card {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .trust-card h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .trust-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Treatments */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .card:hover {
+      border-color: #93c5fd;
+      box-shadow: 0 8px 24px rgba(29, 78, 216, 0.08);
+    }
+
+    .card h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .card p {
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    /* Reviews */
+    .stars {
+      color: var(--accent);
+      font-size: 1rem;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .review-text {
+      font-size: 0.95rem;
+      color: var(--text);
+      margin-bottom: 14px;
+      font-style: italic;
+    }
+
+    .review-author {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    /* Contact */
+    .contact-box {
+      background: var(--primary-light);
+      border: 1px solid #bfdbfe;
+      border-radius: 18px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .contact-box h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      margin-bottom: 8px;
+      font-size: 0.96rem;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 280px;
+      border: 0;
+      border-radius: 14px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .contact-box,
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .trust-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-box {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <h1>Sai Durga Dental Clinic</h1>
+        <span>సాయి దుర్గ డెంటల్ క్లినిక్ · Sramika Nagar, Gajuwaka</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#treatments">Treatments</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary" href="tel:+918121275787">Call Now</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">⭐ 4.9 Rating · 92+ Google Reviews</div>
+        <h2>Honest, Skilled &amp; Gentle Dental Care in Gajuwaka</h2>
+        <p>
+          Led by <strong>Dr. Pranay</strong>, <strong>Sai Durga Dental Clinic</strong> offers patient-first dental care with clear explanations, reasonable pricing, and comfortable treatments for your entire family.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-whatsapp" href="https://wa.me/918121275787?text=Hello%20Sai%20Durga%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20a%20dental%20appointment." target="_blank" rel="noopener">
+            Book Appointment on WhatsApp
+          </a>
+          <a class="btn btn-outline" href="tel:+918121275787">
+            Call 081212 75787
+          </a>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <h3>Clinic Information</h3>
+        <div class="info-item">
+          <strong>Address</strong>
+          6-60-23/5, Beside IDBI Bank, Sramika Nagar, Chinagantyada, Gajuwaka, Andhra Pradesh 530026
+        </div>
+        <div class="info-item">
+          <strong>Doctor</strong>
+          Dr. Pranay
+        </div>
+        <div class="info-item">
+          <strong>Timings</strong>
+          Open Daily · Closes 9:00 PM
+        </div>
+        <div class="info-item">
+          <strong>Phone</strong>
+          081212 75787
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Patients Trust Sai Durga Dental Clinic</h2>
+        <p>
+          Patients across Chinagantyada and Sramika Nagar appreciate our friendly staff, patient explanation of every procedure, and transparent, affordable fees.
+        </p>
+      </div>
+
+      <div class="trust-grid">
+        <div class="trust-card">
+          <h3>4.9 / 5★</h3>
+          <p>Rated 4.9 stars across 92+ verified Google reviews</p>
+        </div>
+        <div class="trust-card">
+          <h3>Dr. Pranay</h3>
+          <p>Known for skilled hands, honesty, and patient-first care</p>
+        </div>
+        <div class="trust-card">
+          <h3>Clear Guidance</h3>
+          <p>Every treatment step is explained patiently before starting</p>
+        </div>
+        <div class="trust-card">
+          <h3>Reasonable Fees</h3>
+          <p>Quality dental treatment with honest, transparent pricing</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Treatments -->
+  <section id="treatments" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Dental Treatments</h2>
+        <p>Comfortable, reliable dental care focused on keeping your natural smile healthy.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>Root Canal Treatment</h3>
+          <p>Careful, pain-managed root canal therapy to save damaged or infected teeth comfortably.</p>
+        </div>
+        <div class="card">
+          <h3>General Dental Checkups</h3>
+          <p>Thorough oral examinations and early diagnosis with honest, easy-to-understand treatment options.</p>
+        </div>
+        <div class="card">
+          <h3>Scaling &amp; Polishing</h3>
+          <p>Gentle professional teeth cleaning to remove plaque, tartar, and keep gums healthy.</p>
+        </div>
+        <div class="card">
+          <h3>Crowns, Bridges &amp; Fillings</h3>
+          <p>Strong, natural-looking restorations to protect weak teeth and repair cavities.</p>
+        </div>
+        <div class="card">
+          <h3>Tooth Extractions</h3>
+          <p>Safe, smooth removal of severely decayed or painful teeth with attentive aftercare.</p>
+        </div>
+        <div class="card">
+          <h3>Senior &amp; Family Dental Care</h3>
+          <p>Extra-patient, gentle dental consultations designed for elders, adults, and children alike.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <h2>What Our Patients Say</h2>
+        <p>4.9-star average across 92 verified Google reviews.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">
+            "Skilled hands, honest care, and a hardworking doctor. Dr. Pranay truly puts patients first. Highly recommended!"
+          </p>
+          <div class="review-author">— Sai Seethal</div>
+        </div>
+
+        <div class="card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">
+            "The doctor was very friendly, patient, and professional throughout my treatment. Everything was explained clearly, and they made sure I was comfortable during the entire process."
+          </p>
+          <div class="review-author">— Bhargav Chintakayala</div>
+        </div>
+
+        <div class="card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">
+            "Very good clinic with excellent treatment. I took my mother here, and she received very good care. The doctor was very kind, patient, and professional."
+          </p>
+          <div class="review-author">— JMSS Prasad</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section-alt">
+    <div class="container">
+      <div class="contact-box">
+        <div>
+          <h3>Visit Sai Durga Dental Clinic</h3>
+          <p><strong>Address:</strong> 6-60-23/5, Beside IDBI Bank, Sramika Nagar, Chinagantyada, Gajuwaka, Andhra Pradesh 530026</p>
+          <p><strong>Phone:</strong> 081212 75787</p>
+          <p><strong>Hours:</strong> Open Daily · Closes 9:00 PM</p>
+          <div class="contact-actions">
+            <a class="btn btn-whatsapp" href="https://wa.me/918121275787?text=Hello%20Sai%20Durga%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20a%20dental%20appointment." target="_blank" rel="noopener">
+              WhatsApp Us
+            </a>
+            <a class="btn btn-primary" href="tel:+918121275787">
+              Call Clinic
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <iframe
+            class="map-frame"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Sai%20Durga%20Dental%20Clinic%20Sramika%20Nagar%20Gajuwaka&t=&z=15&ie=UTF8&iwloc=&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      © 2026 Sai Durga Dental Clinic, Sramika Nagar, Gajuwaka. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
